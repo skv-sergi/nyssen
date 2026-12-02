@@ -1,0 +1,6 @@
+<p>I made a trip to Texas some years ago with my wife. It was half work (for her), half pleasure (for me).</p>
+<p>It was a very interesting experience, because of the places we visited and the people, who were generally very kind and welcoming. I also found the names of some of the places we visited or passed through amusing: Gonzales, Floresville, Corpus Christi (Amarillo was a bit too far).</p>
+<p>But what impressed me most were the sizes and distances. Everything is bigger: streets, beds, cars, cinema seats, t-shirts, hamburgers. And the distances, everything is longer and further away. "You drive and drive and you're still in Texas tomorrow night", as Kerouac writes in ‘On the Road’. It was the first time I ever missed a plane, because we miscalculated the distance on our way back (it looked smaller on the map!).</p>
+<p>But I guess what is too big for me is normal for someone from Texas, and the other way round.</p>
+<p>Font size works the same way. There is no "right" size for everyone. Some people need bigger text to read comfortably, and they change it in their browser settings. If we use pixels, we ignore their choice. If we use rem, we respect it.</p>
+<p>So let's use relative units and let users decide. Small change for us, big difference for them.</p>

@@ -1,0 +1,11 @@
+<p>I am a slow person. And I’m OK with it.</p>
+<p>I get very stressed if I have to do something quickly, and I’m not so OK with it.</p>
+<p>Whether I'm creating something or making a decision, I take my time. I think about it, I rethink it, I change my mind, and then I think it over again. I like things done with care and awareness.</p>
+<p>And I know this doesn't fit very well in a world where budgets are tight, and quantity matters over quality.</p>
+<p>It feels like being a slow loris (a small and slow-moving primate from Southeast Asia). Because they move so slowly, they are very easy to catch, which is one of the many threats to their survival.</p>
+<p>But being slow has one advantage: it gives me time to make things simple. To make something simple, you have to stop, look at it again, ask yourself what really matters, and remove everything else.</p>
+<p>So I think slowness and simplicity make a good pair. And what is more important, simple things are more accessible.</p>
+<p>Simplicity reduces cognitive load, lowers barriers for people with disabilities, and makes digital products easier for everyone to use. A clean page with fewer buttons and links is quicker to move around with a screen reader or a keyboard. Plain words are easier to follow for people with dyslexia or a learning disability. And a short form that asks only what it really needs is much less tiring for someone with ADHD or memory difficulties.</p>
+<p>Accessibility isn't always simple, but simple things are almost always more accessible.</p>
+<hr>
+<p>About the image: I was hoping my daughter, a primatologist who has worked with slow lorises, would have a photo of one. But lorises are nocturnal and very good at hiding, so instead she lent me this bonobo mum and her baby instead, which she photographed in DR Congo.</p>
