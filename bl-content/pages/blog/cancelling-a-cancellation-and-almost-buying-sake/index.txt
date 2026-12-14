@@ -1,0 +1,9 @@
+<p>I was going to cancel a scheduled payment on my bank's mobile app the other day, but then I saw this message:</p>
+<p>'Cancelling this payment could affect your credit score'</p>
+<p>I thought, OK, let's not cancel it yet, I'll try something else first. So I hit the 'Cancel' button. Then this message popped up:</p>
+<p>'Exit Direct Debit Deletion?'<br>'Yes, Cancel' 'No, continue'</p>
+<p>Since I was cancelling a cancellation, it wasn't clear to me whether 'Yes, Cancel' meant 'Cancel the payment' or 'Cancel the cancellation'.</p>
+<p>After some very long and stressful seconds, I hit 'Yes, Cancel', which, happily, was the right option. What a relief!</p>
+<p>Unclear messages like this are a daily barrier for many people with cognitive disabilities. But they can confuse anyone who is tired, stressed, in a hurry or reading in a second language. Often the fix is simple: buttons that say what they do, like 'Keep payment' and 'Cancel payment', instead of making us guess.</p>
+<p>This reminded me of my first day in Japan, years ago. All I wanted was a bottle of water. I knew the kanji for water, 水, but I was tired and confused, and I mixed it up with the one for rice, 米, which you find on sake. I almost walked out with a 2-litre carton of sake.</p>
+<p>I knew the answer, but I was stressed and tired. That's how unclear design feels for many people, every day.</p>
